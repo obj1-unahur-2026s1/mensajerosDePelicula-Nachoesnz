@@ -1,4 +1,4 @@
-import destinos.*
+import destino.*
 import mensajeros.*
 
 

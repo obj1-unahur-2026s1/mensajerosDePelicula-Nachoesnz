@@ -1,4 +1,4 @@
-import vahiculos.*
+import vehiculos.*
 
 
 object roberto {
